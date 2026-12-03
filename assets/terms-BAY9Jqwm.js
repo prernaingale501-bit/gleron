@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-CXCudH8Z.js";import{i as t}from"./ui-BYEIJY97.js";import{o as n}from"./pages-DNo4kdxZ.js";var r=e();function i(){return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(t,{eyebrow:`Legal`,title:`Terms & Conditions`,text:`Draft terms for the Gleron website demonstration.`}),(0,r.jsx)(n,{kind:`terms`})]})}export{i as component};
