@@ -1,0 +1,1 @@
+import{a as e}from"./pages-DkgSi4vh.js";var t=e;export{t as component};
